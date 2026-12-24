@@ -7,3 +7,7 @@
 /output/
 package-lock.json
 test/actual_output.txt
+.spago/
+__pycache__/
+.pytest_cache/
+.venv/
